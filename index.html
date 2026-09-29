@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <!-- Scripts and styles from this page only; network only to Supabase
+       projects. The key is in the fragment and must go nowhere else. -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://*.supabase.co; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Argon Lock share</title>
+  <link rel="stylesheet" href="send.css">
+</head>
+<body>
+  <main class="card">
+    <p class="brand">Argon Lock</p>
+    <h1 id="heading"></h1>
+    <p id="lead" class="muted"></p>
+    <button id="reveal" type="button" class="primary" hidden></button>
+    <section id="content" hidden>
+      <h2 id="title"></h2>
+      <ul id="fields"></ul>
+      <div id="file" hidden></div>
+      <p id="keep" class="muted small"></p>
+    </section>
+    <p id="error" class="error" role="alert" hidden></p>
+  </main>
+  <script src="send.js"></script>
+</body>
+</html>
