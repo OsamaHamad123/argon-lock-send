@@ -1,6 +1,6 @@
 # Argon Lock share page
 
-[![test](https://github.com/OsamaHamad123/argon-lock-send/actions/workflows/test.yml/badge.svg)](https://github.com/OsamaHamad123/argon-lock-send/actions/workflows/test.yml)
+[![test](https://github.com/OsamaHamad123/argon-lock-send/actions/workflows/test.yml/badge.svg)](https://github.com/OsamaHamad123/argon-lock-send/actions/workflows/test.yml) [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 > **Zero-knowledge share page for the Argon Lock password manager: the browser decrypts a shared secret with WebCrypto, and the server only ever sees ciphertext.**
 
